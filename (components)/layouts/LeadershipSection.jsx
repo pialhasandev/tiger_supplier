@@ -45,7 +45,7 @@ export default function LeadershipSection() {
         {/* Leader image */}
         <div className="relative order-1 h-[320px] overflow-hidden rounded-[28px] sm:h-[440px] lg:order-2 lg:h-[585px]">
           <Image
-            src="/labon.jpg"
+            src="/labon.jpeg"
             alt="প্রতিষ্ঠানের নেতৃত্ব"
             fill
             sizes="(max-width: 1024px) 100vw, 55vw"

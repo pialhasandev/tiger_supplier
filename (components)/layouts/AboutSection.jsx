@@ -71,7 +71,7 @@ export default function AboutSection() {
             </div>
 
             <Link
-              href="/pages/products"
+              href="/pages/material"
               className="mt-8 inline-flex items-center gap-2 rounded-xl border border-slate-600 px-5 py-3 font-bold text-white transition hover:border-blue-400 hover:bg-blue-500/10"
             >
               আমাদের পণ্য দেখুন

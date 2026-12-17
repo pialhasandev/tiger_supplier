@@ -1,4 +1,3 @@
-
 import { Mail, MapPin, Phone } from "lucide-react";
 import Container from "../common/Container";
 
@@ -9,7 +8,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-600 via-blue-800 to-[#101827] px-4 py-8 text-white shadow-2xl sm:rounded-[28px] sm:px-6 sm:py-10 md:px-8 lg:py-14"
+      className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-900 via-blue-900 to-[#101827] px-4 py-8 text-white shadow-2xl sm:rounded-[28px] sm:px-6 sm:py-10 md:px-8 lg:py-14"
     >
       <Container>
         <div className="mx-auto max-w-4xl">
@@ -42,9 +41,7 @@ export default function ContactSection() {
               </span>
 
               <span className="min-w-0">
-                <span className="block text-xs text-blue-200">
-                  Call Us
-                </span>
+                <span className="block text-xs text-blue-200">Call Us</span>
                 <span className="mt-1 block break-all text-sm font-semibold sm:text-base">
                   {phone}
                 </span>
@@ -64,9 +61,7 @@ export default function ContactSection() {
               </span>
 
               <span className="min-w-0">
-                <span className="block text-xs text-blue-200">
-                  Email Us
-                </span>
+                <span className="block text-xs text-blue-200">Email Us</span>
                 <span className="mt-1 block break-all text-sm font-semibold sm:text-base">
                   {email}
                 </span>
@@ -80,9 +75,7 @@ export default function ContactSection() {
               </span>
 
               <span className="min-w-0">
-                <span className="block text-xs text-blue-200">
-                  Our Address
-                </span>
+                <span className="block text-xs text-blue-200">Our Address</span>
                 <span className="mt-1 block text-sm leading-6 font-medium">
                   Rahima Plaza(2nd Floor),Tomaltola,Jamalpur Sadar,Jamalpur
                 </span>
@@ -93,11 +86,11 @@ export default function ContactSection() {
           {/* Google Maps */}
           <div className="overflow-hidden rounded-xl border border-white/20 sm:rounded-2xl">
             <iframe
-              title="Balupathor location on Google Maps"
-              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3618.1261942522833!2d89.94507217537304!3d24.927770577885383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDU1JzQwLjAiTiA4OcKwNTYnNTEuNSJF!5e0!3m2!1sen!2sbd!4v1792655425222!5m2!1sen!2sbd"
-              className="block h-56 w-full sm:h-72 md:h-80 lg:h-96"
+              title="Rahima Plaza location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.1347819085327!2d89.9451136751544!3d24.92747797788558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fd7f6b4978ad6d%3A0x2593436398074cee!2sRahima%20Plaza!5e0!3m2!1sen!2sbd!4v1797499097314!5m2!1sen!2sbd"
+              className="block h-56 w-full border-0 sm:h-72 md:h-80 lg:h-96"
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen
             />
           </div>

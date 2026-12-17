@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -14,24 +13,27 @@ import Container from "@/(components)/common/Container";
 
 const team = [
   {
-    name: "রাশেদুল লাবন ",
+    name: "রাশেদুল লাবন",
     role: "প্রতিষ্ঠাতা ও ব্যবস্থাপনা পরিচালক",
-    image: "/labon.jpg",
+    image: "/labon.jpeg",
+    number: "+8801723290809",
     description:
       "প্রতিষ্ঠানের সার্বিক পরিচালনা, ব্যবসায়িক পরিকল্পনা এবং গ্রাহকসেবার মান নিশ্চিত করার দায়িত্বে নিয়োজিত।",
     director: true,
   },
   {
-    name: "কর্মীর নাম ০১",
-    role: "অপারেশনস ও সরবরাহ ব্যবস্থাপক",
-    image: "/worker-1.jpg",
+    name: "রুহুল আমিন",
+    role: "ম্যানেজার",
+    image: "/ruhul.jpeg",
+    number: "+8801717538022",
     description:
       "পণ্য সরবরাহের সমন্বয়, অর্ডার ব্যবস্থাপনা এবং নির্ধারিত সময়ে গ্রাহকের কাছে পণ্য পৌঁছে দেওয়ার দায়িত্ব পালন করেন।",
   },
   {
-    name: "কর্মীর নাম ০২",
-    role: "সেলস ও কাস্টমার সার্ভিস",
-    image: "/worker-2.jpg",
+    name: "কায়সার হাবিব কুশল",
+    role: "ম্যানেজার",
+    image: "/kusol.jpeg",
+    number: "+8801622191051",
     description:
       "গ্রাহকের চাহিদা অনুযায়ী পণ্যের তথ্য, মূল্য এবং অর্ডার-সংক্রান্ত সহায়তা প্রদান করেন।",
   },
@@ -40,22 +42,22 @@ const team = [
 const locations = [
   {
     name: "প্রধান কার্যালয়",
-    address: "আপনার প্রধান কার্যালয়ের ঠিকানা এখানে লিখুন",
-    mapQuery: "Dhaka, Bangladesh",
-    phone: "017XXXXXXXX",
+    address: "জগদ্দল বাজার,পঞ্চগড় সদর,পঞ্চগড়",
+    mapQuery: "Jagdal Bazar, Panchagarh, Bangladesh",
+    phone: "+8801717538022",
   },
   {
     name: "শাখা কার্যালয় ০১",
-    address: "আপনার প্রথম শাখার ঠিকানা এখানে লিখুন",
-    mapQuery: "Gazipur, Bangladesh",
-    phone: "017XXXXXXXX",
+    address: "রহিমা প্লাজা,তমালতলা,জামাল্পুর সদর,জামালপুর",
+    mapQuery: "Rahima Plaza,Tomaltola, Jamalpur, Bangladesh",
+    phone: "+8801723290809",
   },
-  {
-    name: "শাখা কার্যালয় ০২",
-    address: "আপনার দ্বিতীয় শাখার ঠিকানা এখানে লিখুন",
-    mapQuery: "Mymensingh, Bangladesh",
-    phone: "017XXXXXXXX",
-  },
+  // {
+  //   name: "শাখা কার্যালয় ০২",
+  //   address: "আপনার দ্বিতীয় শাখার ঠিকানা এখানে লিখুন",
+  //   mapQuery: "Mymensingh, Bangladesh",
+  //   phone: "017XXXXXXXX",
+  // },
 ];
 
 const values = [
@@ -83,7 +85,6 @@ export default function page() {
   return (
     <main className="min-h-screen pt-10 overflow-hidden bg-[#0b1120] text-white">
       {/* Hero */}
-      
 
       {/* Company introduction */}
       <section className="px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
@@ -91,15 +92,15 @@ export default function page() {
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <div className="relative min-h-[280px] overflow-hidden rounded-3xl border border-white/10 bg-[#111827] sm:min-h-[420px]">
               <Image
-                src="/labon.jpg"
+                src="/labon2.jpeg"
                 alt="টাইগার সাপ্লায়ার্সের ব্যবস্থাপনা পরিচালক"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className=" object-cover object-center"
+                className=" object-cover object-top"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-6 pt-16 sm:p-8 sm:pt-20">
                 <p className="text-xl font-extrabold sm:text-2xl">
-                  রাশেদুল লাবন 
+                  রাশেদুল লাবন
                 </p>
                 <p className="mt-2 text-sm text-blue-300 sm:text-base">
                   প্রতিষ্ঠাতা ও ব্যবস্থাপনা পরিচালক
@@ -118,18 +119,16 @@ export default function page() {
               </h2>
 
               <p className="mt-6 text-sm leading-8 text-slate-300 sm:text-base">
-                টাইগার সাপ্লায়ার্সের লক্ষ্য হলো নির্মাণসামগ্রী সংগ্রহ
-                ও সরবরাহের প্রক্রিয়াকে গ্রাহকদের জন্য আরও সহজ,
-                সুশৃঙ্খল এবং নির্ভরযোগ্য করা। আমরা গ্রাহকের চাহিদা
-                বুঝে উপযুক্ত পণ্য, মূল্য এবং সরবরাহের বিষয়ে
-                পরিষ্কারভাবে যোগাযোগ করার ওপর গুরুত্ব দিই।
+                টাইগার সাপ্লায়ার্সের লক্ষ্য হলো নির্মাণসামগ্রী সংগ্রহ ও
+                সরবরাহের প্রক্রিয়াকে গ্রাহকদের জন্য আরও সহজ, সুশৃঙ্খল এবং
+                নির্ভরযোগ্য করা। আমরা গ্রাহকের চাহিদা বুঝে উপযুক্ত পণ্য, মূল্য
+                এবং সরবরাহের বিষয়ে পরিষ্কারভাবে যোগাযোগ করার ওপর গুরুত্ব দিই।
               </p>
 
               <p className="mt-4 text-sm leading-8 text-slate-300 sm:text-base">
-                আমাদের পরিচালনা দল ও কর্মীরা অর্ডার সমন্বয় থেকে
-                সরবরাহ পর্যন্ত প্রতিটি ধাপে আন্তরিক সেবা দেওয়ার
-                চেষ্টা করেন। প্রতিটি গ্রাহকের সঙ্গে দীর্ঘমেয়াদি
-                আস্থার সম্পর্ক গড়ে তোলাই আমাদের প্রত্যাশা।
+                আমাদের পরিচালনা দল ও কর্মীরা অর্ডার সমন্বয় থেকে সরবরাহ পর্যন্ত
+                প্রতিটি ধাপে আন্তরিক সেবা দেওয়ার চেষ্টা করেন। প্রতিটি গ্রাহকের
+                সঙ্গে দীর্ঘমেয়াদি আস্থার সম্পর্ক গড়ে তোলাই আমাদের প্রত্যাশা।
               </p>
 
               <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -165,8 +164,8 @@ export default function page() {
               কেন আমাদের বেছে নেবেন?
             </h2>
             <p className="mt-4 text-sm leading-7 text-slate-400 sm:text-base">
-              আমাদের কাজের প্রতিটি ধাপে গ্রাহকের চাহিদা ও নির্ভরযোগ্য
-              সেবাকে গুরুত্ব দেওয়া হয়।
+              আমাদের কাজের প্রতিটি ধাপে গ্রাহকের চাহিদা ও নির্ভরযোগ্য সেবাকে
+              গুরুত্ব দেওয়া হয়।
             </p>
           </div>
 
@@ -207,8 +206,8 @@ export default function page() {
               আমাদের নেতৃত্ব ও টিম
             </h2>
             <p className="mt-4 text-sm leading-7 text-slate-400 sm:text-base">
-              দক্ষ পরিচালনা ও সমন্বিত প্রচেষ্টার মাধ্যমে আমরা
-              গ্রাহকদের সেবা দেওয়ার চেষ্টা করি।
+              দক্ষ পরিচালনা ও সমন্বিত প্রচেষ্টার মাধ্যমে আমরা গ্রাহকদের সেবা
+              দেওয়ার চেষ্টা করি।
             </p>
           </div>
 
@@ -217,9 +216,7 @@ export default function page() {
               <article
                 key={person.name}
                 className={`overflow-hidden rounded-2xl border bg-[#111827] transition hover:-translate-y-1 ${
-                  person.director
-                    ? "border-blue-400/40"
-                    : "border-white/10"
+                  person.director ? "border-blue-400/40" : "border-white/10"
                 }`}
               >
                 <div className="relative h-[320px] overflow-hidden bg-[#182235] sm:h-[360px]">
@@ -239,15 +236,25 @@ export default function page() {
                 </div>
 
                 <div className="p-6">
-                  <h3 className="text-xl font-extrabold">
-                    {person.name}
-                  </h3>
+                  <h3 className="text-xl font-extrabold">{person.name}</h3>
+
                   <p className="mt-2 text-sm font-semibold text-blue-300">
                     {person.role}
                   </p>
+
                   <p className="mt-4 text-sm leading-7 text-slate-400">
                     {person.description}
                   </p>
+
+                  {person.number && (
+                    <a
+                      href={`tel:${person.number.replace(/\s+/g, "")}`}
+                      className="mt-5 flex items-center gap-3 rounded-xl border border-blue-400/20 bg-blue-500/10 px-4 py-3 text-sm font-bold text-blue-300 transition hover:border-blue-400/50 hover:bg-blue-500 hover:text-white"
+                    >
+                      <Phone size={18} />
+                      <span>{person.number}</span>
+                    </a>
+                  )}
                 </div>
               </article>
             ))}
@@ -266,19 +273,19 @@ export default function page() {
               আমাদের কার্যালয় ও অবস্থান
             </h2>
             <p className="mt-4 text-sm leading-7 text-slate-400 sm:text-base">
-              নিচে আমাদের কার্যালয়গুলোর ঠিকানা ও মানচিত্রের নমুনা
-              দেওয়া হয়েছে। প্রকৃত অবস্থান অনুযায়ী এগুলো পরিবর্তন করুন।
+              নিচে আমাদের কার্যালয়গুলোর ঠিকানা ও মানচিত্রের নমুনা দেওয়া
+              হয়েছে। প্রকৃত অবস্থান অনুযায়ী এগুলো পরিবর্তন করুন।
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             {locations.map((location) => {
               const embedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(
-                location.mapQuery
+                location.mapQuery,
               )}&z=13&output=embed`;
 
               const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-                location.mapQuery
+                location.mapQuery,
               )}`;
 
               return (
@@ -342,8 +349,8 @@ export default function page() {
               আপনার নির্মাণসামগ্রী প্রয়োজন?
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-              পণ্যের বিবরণ, মূল্য এবং সরবরাহ সম্পর্কে জানতে আমাদের
-              সঙ্গে যোগাযোগ করুন।
+              পণ্যের বিবরণ, মূল্য এবং সরবরাহ সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ
+              করুন।
             </p>
             <Link
               href="/pages/contact"
