@@ -1,4 +1,3 @@
-
 import Container from "@/(components)/common/Container";
 import Image from "next/image";
 import Link from "next/link";
@@ -6,63 +5,48 @@ import Link from "next/link";
 const products = [
   {
     id: 1,
-    name: "৩/৪ ইঞ্চি ব্ল্যাক স্টোন",
-    englishName: "3/4 Inch Black Stone",
-    size: "প্রায় ১৯–২০ মিমি",
-    image: "/ex.jpg",
+    name: "হোয়াইট ২.৪ এফএম বালি",
+    englishName: "White FM 2.4",
+    size: "২.৪ মিমি",
+    image: "/24.jpeg",
     description:
-      "মজবুত কংক্রিট ও আরসিসি নির্মাণকাজে ব্যবহৃত জনপ্রিয় স্টোন চিপস।",
-    uses: ["ছাদ ঢালাই", "বিম ও কলাম", "ফাউন্ডেশন"],
+      "হোয়াইট ২.৪ এফএম (White FM 2.4) সাদা রঙের ফ্রেশ, কাদামুক্ত ও মাঝারি-মিহি দানার বাছাইকৃত বালি, যা মজবুত ঢালাই, গাঁথুনি ও প্লাস্টারসহ সব ধরনের কনস্ট্রাকশন কাজের জন্য উপযোগী এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
   {
     id: 2,
-    name: "১/২ ইঞ্চি স্টোন চিপস",
-    englishName: "1/2 Inch Stone Chips",
-    size: "প্রায় ১২ মিমি",
-    image: "/ex.jpg",
+    name: "২.৫ এফএম বালি",
+    englishName: "2.5 FM Coarse Sand",
+    size: "২.৫ মিমি",
+    image: "/2.5.jpeg",
     description:
-      "ছোট আকারের পাথরের চিপস, নির্দিষ্ট কংক্রিট মিক্স ও অন্যান্য নির্মাণকাজে ব্যবহৃত হয়।",
-    uses: ["কংক্রিটের কাজ", "ফ্লোরিং বেইস", "ব্লক তৈরি"],
+      "২.৫ এফএম (2.5 FM) মোটা বালি মজবুত ঢালাই ও কনস্ট্রাকশন কাজের জন্য কাদামুক্ত, ঝরঝরে ও বাছাইকৃত বালি, যা ছাদ ঢালাই, কলাম, বিম এবং ফাউন্ডেশন ও বেসের কাজে ব্যবহারের উপযোগী।",
   },
   {
     id: 3,
-    name: "১/৪ ইঞ্চি স্টোন চিপস",
-    englishName: "1/4 Inch Stone Chips",
-    size: "প্রায় ৬ মিমি",
-    image: "/ex.jpg",
+    name: "হোয়াইট ব্রাউন ২.৬ এফএম বালি",
+    englishName: "White Brown FM 2.6",
+    size: "২.৬ মিমি",
+    image: "/2.6.jpeg",
     description:
-      "ছোট আকারের অ্যাগ্রিগেট, ফিনিশিং ও উপযুক্ত মিশ্রণভিত্তিক কাজে ব্যবহার করা হয়।",
-    uses: ["ফিনিশিং কাজ", "নির্দিষ্ট কংক্রিট মিক্স", "প্রিকাস্ট পণ্য"],
+      "হোয়াইট ব্রাউন ২.৬ এফএম (White Brown FM 2.6) বালি কাদামুক্ত, ঝরঝরে ও বড় দানার বাছাইকৃত মোটা বালি, যা মজবুত ছাদ ঢালাই, কলাম, বিম এবং ভারী ফাউন্ডেশন ও কনস্ট্রাকশন কাজের জন্য উপযোগী।",
   },
   {
     id: 4,
-    name: "বোল্ডার পাথর",
-    englishName: "Boulder Stone",
-    size: "বড় আকারের পাথর",
-    image: "/ex.jpg",
+    name: "ব্রাউন ২.৭ এফএম বালি",
+    englishName: "Brown FM 2.7",
+    size: "২.৭ মিমি",
+    image: "/2.7.jpeg",
     description:
-      "বড় আকারের শক্ত পাথর, যা অবকাঠামো নির্মাণ ও প্রয়োজনে ক্রাশিংয়ের কাজে ব্যবহৃত হয়।",
-    uses: ["রিটেইনিং ওয়াল", "নদীর তীর সংরক্ষণ", "রোড বেইস"],
+      "ব্রাউন ২.৭ এফএম (Brown 2.7) সবচেয়ে জনপ্রিয়, কাদামুক্ত ও মোটা দানার বাছাইকৃত বালি, যা মজবুত ঢালাই ও কলামের কাজের জন্য একদম উপযুক্ত এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
   {
     id: 5,
-    name: "স্টোন ডাস্ট",
-    englishName: "Stone Dust",
-    size: "সূক্ষ্ম পাথরের গুঁড়া",
-    image: "/ex.jpg",
+    name: "গোল্ডেন ২.৪ এফএম বালি",
+    englishName: "Golden FM 2.4",
+    size: "২.৪ মিমি",
+    image: "/2.4g.jpeg",
     description:
-      "পাথর ভাঙার সময় তৈরি হওয়া সূক্ষ্ম উপাদান, যা নির্ধারিত স্পেসিফিকেশন অনুযায়ী বিভিন্ন কাজে ব্যবহৃত হয়।",
-    uses: ["বেইস প্রস্তুত", "পেভিং কাজে", "নির্বাচিত মিশ্রণ"],
-  },
-  {
-    id: 6,
-    name: "নুড়ি পাথর",
-    englishName: "Pea Gravel",
-    size: "ছোট ও গোলাকার দানা",
-    image: "/ex.jpg",
-    description:
-      "ছোট ও তুলনামূলক গোলাকার পাথর, যা ড্রেনেজ, ল্যান্ডস্কেপিং এবং নির্দিষ্ট নির্মাণকাজে ব্যবহৃত হয়।",
-    uses: ["ড্রেনেজ", "বাগান সাজানো", "ল্যান্ডস্কেপিং"],
+      "গোল্ডেন ২.৪ এফএম (Golden FM 2.4) পঞ্চগড়ের সোনালি রঙের কাদামুক্ত ও ঝরঝরে বালি (পঞ্চগড়ে এই রঙের বালি এর চেয়ে বেশি মোটা হয় না), যা ঢালাই ও কনস্ট্রাকশন কাজের জন্য উপযোগী এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
 ];
 
@@ -75,7 +59,7 @@ export default function Page() {
   return (
     <section
       id="stone-products"
-      className="bg-[#0f1727] py-16 text-white sm:py-20 lg:py-24" 
+      className="bg-[#0f1727] py-16 text-white sm:py-20 lg:py-24"
     >
       <Container>
         {/* Section heading */}
@@ -92,10 +76,9 @@ export default function Page() {
           </h2>
 
           <p className="mt-5 text-sm leading-7 text-slate-300 sm:text-base">
-            বাড়ি, ভবন, রাস্তা ও অন্যান্য নির্মাণ প্রকল্পের জন্য
-            বিভিন্ন ধরনের স্টোন চিপস ও পাথর সম্পর্কে জানুন।
-            আপনার কাজ অনুযায়ী পণ্যের সাইজ ও সরবরাহের তথ্য জানতে
-            আমাদের সাথে যোগাযোগ করুন।
+            বাড়ি, ভবন, রাস্তা ও অন্যান্য নির্মাণ প্রকল্পের জন্য বিভিন্ন ধরনের
+            স্টোন চিপস ও পাথর সম্পর্কে জানুন। আপনার কাজ অনুযায়ী পণ্যের সাইজ ও
+            সরবরাহের তথ্য জানতে আমাদের সাথে যোগাযোগ করুন।
           </p>
         </div>
 
@@ -107,11 +90,13 @@ export default function Page() {
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-700 bg-[#111a2b] shadow-lg shadow-black/10 transition duration-300 hover:-translate-y-1 hover:border-blue-500/60 hover:shadow-xl hover:shadow-blue-950/20"
             >
               {/* Product image */}
+              {/* Product image */}
               <div className="relative h-56 overflow-hidden bg-slate-800 sm:h-64">
                 <Image
-                  src="/ex.jpg"
-                  alt={product.englishName}
+                  src={product.image}
+                  alt={product.name}
                   fill
+                  priority={product.id === 1}
                   sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                   className="object-cover transition duration-500 group-hover:scale-105"
                 />
@@ -135,28 +120,10 @@ export default function Page() {
                   {product.description}
                 </p>
 
-                {/* Product uses */}
-                <div className="mt-5">
-                  <h4 className="text-sm font-bold text-slate-100">
-                    ব্যবহার
-                  </h4>
-
-                  <ul className="mt-3 flex flex-wrap gap-2">
-                    {product.uses.map((use) => (
-                      <li
-                        key={use}
-                        className="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-xs font-medium text-slate-300"
-                      >
-                        {use}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
                 {/* WhatsApp product inquiry */}
                 <Link
                   href={whatsappLink(
-                    `আসসালামু আলাইকুম, আমি ${product.name} সম্পর্কে জানতে চাই। পণ্যের সাইজ, মূল্য ও ডেলিভারির তথ্য জানাবেন।`
+                    `আসসালামু আলাইকুম, আমি ${product.name} সম্পর্কে জানতে চাই। পণ্যের সাইজ, মূল্য ও ডেলিভারির তথ্য জানাবেন।`,
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -176,13 +143,13 @@ export default function Page() {
           </h3>
 
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-            পাথরের সাইজ, পরিমাণ, বর্তমান মূল্য ও ডেলিভারির তথ্য জানতে
-            Tiger Supplier-এর সাথে যোগাযোগ করুন।
+            পাথরের সাইজ, পরিমাণ, বর্তমান মূল্য ও ডেলিভারির তথ্য জানতে Tiger
+            Supplier-এর সাথে যোগাযোগ করুন।
           </p>
 
           <Link
             href={whatsappLink(
-              "আসসালামু আলাইকুম, আমি বালু পাথরের মূল্য ও সরবরাহ সম্পর্কে জানতে চাই।"
+              "আসসালামু আলাইকুম, আমি বালু পাথরের মূল্য ও সরবরাহ সম্পর্কে জানতে চাই।",
             )}
             target="_blank"
             rel="noopener noreferrer"

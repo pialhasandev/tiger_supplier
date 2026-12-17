@@ -9,86 +9,83 @@ import { Eye } from "lucide-react";
 const products = [
   {
     id: 1,
-    image: "/ex.jpg",
-    category: "বালু সামগ্রী",
-    title: "২.৮ মিমি সিলেকশন বালু (সর্বোচ্চ মোটা দানা)",
-    description: "নির্মাণকাজের জন্য বাছাইকৃত মানসম্মত বালু।",
+    image: "/24.jpeg",
+    category: "White FM 2.4",
+    title: "হোয়াইট ২.৪ এফএম বালি",
+    size: "২.৪ মিমি",
+    description:
+      "হোয়াইট ২.৪ এফএম (White FM 2.4) সাদা রঙের ফ্রেশ, কাদামুক্ত ও মাঝারি-মিহি দানার বাছাইকৃত বালি, যা মজবুত ঢালাই, গাঁথুনি ও প্লাস্টারসহ সব ধরনের কনস্ট্রাকশন কাজের জন্য উপযোগী এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
   {
     id: 2,
-    image: "/img1.jpg",
-    category: "স্টোন চিপস",
-    title: '৩/৪" Black Stone (ব্ল্যাক স্টোন)',
-    description: "RCC ঢালাই, ভিত্তি নির্মাণ ও অন্যান্য কাজে উপযোগী উন্নত মানের পাথর।",
+    image: "/2.5.jpeg",
+    category: "2.5 FM Coarse Sand",
+    title: "২.৫ এফএম বালি",
+    size: "২.৫ মিমি",
+    description:
+      "২.৫ এফএম (2.5 FM) মোটা বালি মজবুত ঢালাই ও কনস্ট্রাকশন কাজের জন্য কাদামুক্ত, ঝরঝরে ও বাছাইকৃত বালি, যা ছাদ ঢালাই, কলাম, বিম এবং ফাউন্ডেশন ও বেসের কাজে ব্যবহারের উপযোগী।",
   },
   {
     id: 3,
-    image: "/img2.jpg",
-    category: "স্টোন চিপস",
-    title: "১/২ ইঞ্চি পাথর",
-    description: "কংক্রিট, স্ল্যাব, বিম ও অন্যান্য নির্মাণকাজের জন্য মানসম্মত পাথর।",
+    image: "/2.6.jpeg",
+    category: "White Brown FM 2.6",
+    title: "হোয়াইট ব্রাউন ২.৬ এফএম বালি",
+    size: "২.৬ মিমি",
+    description:
+      "হোয়াইট ব্রাউন ২.৬ এফএম (White Brown FM 2.6) বালি কাদামুক্ত, ঝরঝরে ও বড় দানার বাছাইকৃত মোটা বালি, যা মজবুত ছাদ ঢালাই, কলাম, বিম এবং ভারী ফাউন্ডেশন ও কনস্ট্রাকশন কাজের জন্য উপযোগী।",
   },
   {
     id: 4,
-    image: "/ex.jpg",
-    category: "বালু সামগ্রী",
-    title: "নির্মাণকাজের বাছাইকৃত বালু",
-    description: "বিভিন্ন ধরনের নির্মাণকাজের জন্য উপযোগী বালু।",
+    image: "/2.7.jpeg",
+    category: "Brown FM 2.7",
+    title: "ব্রাউন ২.৭ এফএম বালি",
+    size: "২.৭ মিমি",
+    description:
+      "ব্রাউন ২.৭ এফএম (Brown 2.7) সবচেয়ে জনপ্রিয়, কাদামুক্ত ও মোটা দানার বাছাইকৃত বালি, যা মজবুত ঢালাই ও কলামের কাজের জন্য একদম উপযুক্ত এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
   {
     id: 5,
-    image: "/img1.jpg",
-    category: "স্টোন চিপস",
-    title: "উন্নত মানের স্টোন চিপস",
-    description: "নির্মাণকাজের জন্য বাছাইকৃত পাথর ও স্টোন চিপস।",
+    image: "/2.4g.jpeg",
+    category: "Golden FM 2.4",
+    title: "গোল্ডেন ২.৪ এফএম বালি",
+    size: "২.৪ মিমি",
+    description:
+      "গোল্ডেন ২.৪ এফএম (Golden FM 2.4) পঞ্চগড়ের সোনালি রঙের কাদামুক্ত ও ঝরঝরে বালি (পঞ্চগড়ে এই রঙের বালি এর চেয়ে বেশি মোটা হয় না), যা ঢালাই ও কনস্ট্রাকশন কাজের জন্য উপযোগী এবং সঠিক মাপে সরাসরি সাইটে সরবরাহ করা হয়।",
   },
-  {
-    id: 6,
-    image: "/img2.jpg",
-    category: "অন্যান্য সামগ্রী",
-    title: "নির্মাণসামগ্রী",
-    description: "আপনার নির্মাণ প্রকল্পের প্রয়োজনীয় সামগ্রী।",
-  },
-];
-
-const categories = [
-  "সবগুলো",
-  "বালু",
-  "পাথর",
-  "স্টোন চিপস",
-  "অন্যান্য সামগ্রী",
 ];
 
 export default function ImageSlider() {
   const [activeCategory, setActiveCategory] = useState("সবগুলো");
 
-  const filteredProducts = products.filter((product) => {
-    if (activeCategory === "সবগুলো") return true;
-    if (activeCategory === "বালু") {
-      return product.category === "বালু সামগ্রী";
-    }
-    if (activeCategory === "পাথর") {
-      return product.category === "স্টোন চিপস";
-    }
-    return product.category === activeCategory;
-  });
+  const categories = ["সবগুলো", "বালু"];
+
+  const filteredProducts =
+    activeCategory === "সবগুলো" ? products : products;
+
+  const whatsappLink = (product) =>
+    `https://wa.me/8801723290809?text=${encodeURIComponent(
+      `আসসালামু আলাইকুম, আমি ${product.title} সম্পর্কে জানতে চাই। পণ্যের সাইজ, মূল্য ও ডেলিভারির তথ্য জানাবেন।`
+    )}`;
 
   const settings = {
     dots: true,
-    infinite: filteredProducts.length > 3,
+    infinite: true,
     speed: 600,
-    slidesToShow: Math.min(filteredProducts.length, 3),
+    slidesToShow: 3,
     slidesToScroll: 1,
-    autoplay: filteredProducts.length > 3,
+    autoplay: true,
     autoplaySpeed: 3500,
     arrows: true,
+    pauseOnHover: true,
+
     appendDots: (dots) => (
-      <div className="!static mt-2">
+      <div className="!static mt-3">
         <ul className="m-0 flex items-center justify-center gap-1.5">
           {dots}
         </ul>
       </div>
     ),
+
     customPaging: () => (
       <button
         type="button"
@@ -96,11 +93,12 @@ export default function ImageSlider() {
         className="!h-1.5 !w-1.5 !rounded-full !bg-[#34445f] !p-0"
       />
     ),
+
     responsive: [
       {
         breakpoint: 1024,
         settings: {
-          slidesToShow: Math.min(filteredProducts.length, 2),
+          slidesToShow: 2,
           slidesToScroll: 1,
         },
       },
@@ -115,34 +113,39 @@ export default function ImageSlider() {
   };
 
   return (
-    <section className="min-h-screen bg-[#0e1727] px-4 py-12 text-white sm:px-6 lg:px-8">
+    <section
+      id="products"
+      className="min-h-screen bg-[#0e1727] px-4 py-12 text-white sm:px-6 lg:px-8"
+    >
       <div className="mx-auto max-w-5xl">
-        {/* শিরোনাম */}
-        <div className="mb-4 max-w-md">
+
+        {/* Section heading */}
+        <div className="mb-5 max-w-md">
           <p className="mb-2 text-[11px] font-bold uppercase tracking-[1.5px] text-[#9bbcff]">
-            আমাদের পণ্যের সংগ্রহ
+            আমাদের বালুর সংগ্রহ
           </p>
 
-          <h2 className="max-w-[260px] text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
+          <h2 className="max-w-[320px] text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
             নির্মাণের প্রতিটি ধাপে
             <br />
-            প্রয়োজনীয় উপকরণ
+            মানসম্মত বাছাইকৃত বালি
           </h2>
 
           <p className="mt-3 max-w-lg text-xs leading-6 text-slate-300">
-            বালু ও পাথর থেকে শুরু করে নির্মাণসামগ্রী—আপনার
-            প্রকল্পের জন্য নির্ভরযোগ্য সরবরাহ এবং মানসম্মত পণ্য।
+            হোয়াইট, ব্রাউন ও গোল্ডেন এফএম বালু থেকে
+            আপনার নির্মাণ প্রকল্পের জন্য প্রয়োজনীয়
+            মানসম্মত বালি সরাসরি সাইটে সরবরাহ করা হয়।
           </p>
         </div>
 
-        {/* ক্যাটাগরি বাটন */}
-        <div className="mb-4 flex flex-wrap gap-2">
+        {/* Category buttons */}
+        <div className="mb-5 flex flex-wrap gap-2">
           {categories.map((category) => (
             <button
               key={category}
               type="button"
               onClick={() => setActiveCategory(category)}
-              className={`rounded-full border px-3 py-2 text-xs font-semibold transition duration-300 ${
+              className={`rounded-full border px-4 py-2 text-xs font-semibold transition duration-300 ${
                 activeCategory === category
                   ? "border-[#83aaff] bg-[#83aaff] text-[#0e1727]"
                   : "border-slate-600/60 bg-transparent text-slate-200 hover:border-[#83aaff] hover:text-white"
@@ -153,90 +156,100 @@ export default function ImageSlider() {
           ))}
         </div>
 
-        {/* পণ্যের স্লাইডার */}
-        {filteredProducts.length > 0 && (
-          <Slider
-            key={activeCategory}
-            {...settings}
-            className="product-slider"
-          >
-            {filteredProducts.map((product) => (
-              <div key={product.id} className="px-2 pb-1">
-                <article className="group flex h-[318px] flex-col overflow-hidden rounded-xl border border-slate-600/50 bg-[#111b2c] transition duration-300 hover:border-slate-500">
-                  {/* পণ্যের ছবি */}
-                  <div className="relative h-[185px] shrink-0 overflow-hidden border-b border-slate-700/60 bg-[#182337]">
-                    <Image
-                      src={product.image}
-                      alt={product.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
+        {/* Product slider */}
+        <Slider
+          {...settings}
+          className="product-slider"
+        >
+          {filteredProducts.map((product) => (
+            <div key={product.id} className="px-2 pb-2">
+              <article className="group flex h-[390px] flex-col overflow-hidden rounded-xl border border-slate-600/50 bg-[#111b2c] transition duration-300 hover:border-[#83aaff]/60">
 
-                    <span className="absolute left-2 top-2 rounded-md bg-[#76a5ff] px-2 py-1 text-[9px] font-bold text-white shadow">
-                      নির্বাচিত
-                    </span>
+                {/* Product image */}
+                <div className="relative h-[185px] shrink-0 overflow-hidden border-b border-slate-700/60 bg-[#182337]">
+
+                  <Image
+                    src={product.image}
+                    alt={product.title}
+                    fill
+                    priority={product.id === 1}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+
+                  <span className="absolute left-2 top-2 rounded-md bg-[#76a5ff] px-2 py-1 text-[9px] font-bold text-white shadow">
+                    {product.size}
+                  </span>
+                </div>
+
+                {/* Product details */}
+                <div className="flex min-h-0 flex-1 flex-col p-3">
+
+                  <p className="mb-1 text-[10px] font-semibold text-[#83aaff]">
+                    {product.category}
+                  </p>
+
+                  <h3 className="line-clamp-2 text-sm font-bold leading-5 text-slate-100">
+                    {product.title}
+                  </h3>
+
+                  <p className="mt-2 line-clamp-4 text-[10px] leading-5 text-slate-400">
+                    {product.description}
+                  </p>
+
+                  {/* WhatsApp buttons */}
+                  <div className="mt-auto flex items-center justify-between pt-3">
+
+                    <a
+                      href={whatsappLink(product)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs font-bold text-slate-200 transition hover:text-[#83aaff]"
+                    >
+                      মূল্য জানতে যোগাযোগ করুন
+                    </a>
+
+                    <a
+                      href={whatsappLink(product)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${product.title} সম্পর্কে জানুন`}
+                      title="বিস্তারিত জানতে"
+                      className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0b1423] text-slate-300 transition hover:bg-[#83aaff] hover:text-[#0e1727]"
+                    >
+                      <Eye size={15} />
+                    </a>
+
                   </div>
+                </div>
+              </article>
+            </div>
+          ))}
+        </Slider>
 
-                  {/* পণ্যের বিবরণ */}
-                  <div className="flex min-h-0 flex-1 flex-col p-3">
-                    <p className="mb-1 text-[10px] font-semibold text-[#83aaff]">
-                      {product.category}
-                    </p>
+        {/* Bottom WhatsApp CTA */}
+        <div className="mt-10 rounded-xl border border-slate-700 bg-[#111b2c] px-5 py-7 text-center">
+          <h3 className="text-xl font-bold text-white">
+            আপনার প্রকল্পের জন্য বালি খুঁজছেন?
+          </h3>
 
-                    <h3 className="line-clamp-2 text-sm font-bold leading-5 text-slate-100">
-                      {product.title}
-                    </h3>
-
-                    <p className="mt-1 line-clamp-2 text-[10px] leading-4 text-slate-400">
-                      {product.description}
-                    </p>
-
-                    <div className="mt-auto flex items-center justify-between pt-2">
-                      <a
-                        href={`https://wa.me/01723290809?text=${encodeURIComponent(
-                          `আসসালামু আলাইকুম, আমি "${product.title}" সম্পর্কে জানতে চাই।`
-                        )}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-xs font-bold text-slate-200 transition hover:text-[#83aaff]"
-                      >
-                        কোটেশন নিন
-                      </a>
-
-                      <button
-                        type="button"
-                        onClick={() =>
-                          window.open(
-                            `https://wa.me/01723290809?text=${encodeURIComponent(
-                              `আসসালামু আলাইকুম, আমি "${product.title}" সম্পর্কে বিস্তারিত জানতে চাই।`
-                            )}`,
-                            "_blank",
-                            "noopener,noreferrer"
-                          )
-                        }
-                        aria-label={`${product.title} সম্পর্কে জানুন`}
-                        title="বিস্তারিত জানতে"
-                        className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0b1423] text-slate-300 transition hover:bg-[#83aaff] hover:text-[#0e1727]"
-                      >
-                        <Eye size={15} />
-                      </button>
-                    </div>
-                  </div>
-                </article>
-              </div>
-            ))}
-          </Slider>
-        )}
-
-        {filteredProducts.length === 0 && (
-          <p className="rounded-xl border border-slate-700 p-8 text-center text-sm text-slate-300">
-            এই ক্যাটাগরিতে এখন কোনো পণ্য নেই।
+          <p className="mt-2 text-xs leading-6 text-slate-300">
+            বালির সাইজ, পরিমাণ, বর্তমান মূল্য ও ডেলিভারির তথ্য জানতে
+            Tiger Supplier-এর সাথে যোগাযোগ করুন।
           </p>
-        )}
+
+          <a
+            href="https://wa.me/8801723290809?text=আসসালামু%20আলাইকুম%2C%20আমি%20বালির%20মূল্য%20ও%20সরবরাহ%20সম্পর্কে%20জানতে%20চাই।"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex rounded-lg bg-[#83aaff] px-6 py-3 text-sm font-bold text-[#0e1727] transition hover:bg-blue-300"
+          >
+            WhatsApp-এ যোগাযোগ করুন
+          </a>
+        </div>
       </div>
 
-      {/* স্লাইডারের ডটের ডিজাইন */}
+      {/* Slider styling */}
       <style jsx global>{`
         .product-slider .slick-dots li {
           width: 10px;
@@ -248,20 +261,46 @@ export default function ImageSlider() {
           width: 10px;
           height: 10px;
           padding: 0;
+          border-radius: 9999px;
+          background: #34445f;
+          opacity: 1;
         }
 
         .product-slider .slick-dots li button:before {
           display: none;
         }
 
-        .product-slider .slick-dots li button {
-          border-radius: 9999px;
-          background: #34445f;
-          opacity: 1;
-        }
-
         .product-slider .slick-dots li.slick-active button {
           background: #83aaff;
+        }
+
+        .product-slider .slick-prev,
+        .product-slider .slick-next {
+          z-index: 10;
+        }
+
+        .product-slider .slick-prev {
+          left: -12px;
+        }
+
+        .product-slider .slick-next {
+          right: -12px;
+        }
+
+        .product-slider .slick-prev:before,
+        .product-slider .slick-next:before {
+          color: #83aaff;
+          font-size: 22px;
+        }
+
+        @media (max-width: 640px) {
+          .product-slider .slick-prev {
+            left: -8px;
+          }
+
+          .product-slider .slick-next {
+            right: -8px;
+          }
         }
       `}</style>
     </section>
